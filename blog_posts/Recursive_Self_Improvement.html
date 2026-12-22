@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="If I gave an AI lab a hundred times as many brilliant researchers tomorrow, but exactly the same number of GPUs, how much sooner would it train its next model?">
+    <meta name="author" content="Patrick Phillips">
+
+    <title>We’ve been recursively improving AI for decades. What changes now? | Patrick Phillips</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="../vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <link href="../css/modern-business.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">Patrick Phillips</a>
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../Papers.html">Papers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../project-portfolio.html">Project Portfolio</a>
+                    </li>
+                    <li class="nav-item active dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownBlog" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Blog
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownBlog">
+                            <a class="dropdown-item active" href="../Philosophy-Blog.html">Philosophy Blog</a>
+                            <a class="dropdown-item" href="../Personal-Blog.html">Personal Blog</a>
+                            <a class="dropdown-item" href="Blogpost__welcome__.html">Welcome to the Blog!</a>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownOtherPages" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Other Pages
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownOtherPages">
+                            <a class="dropdown-item" href="../button.html">button</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="container">
+
+        <!-- Page Heading/Breadcrumbs -->
+        <h1 class="mt-4 mb-3">We’ve been recursively improving AI for decades. What changes now?
+            <small class="d-block">by Patrick Phillips</small>
+        </h1>
+
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item">
+                <a href="../index.html">Home</a>
+            </li>
+            <li class="breadcrumb-item">
+                <a href="../Philosophy-Blog.html">Philosophy Blog</a>
+            </li>
+            <li class="breadcrumb-item active">
+                We’ve been recursively improving AI for decades. What changes now?
+            </li>
+        </ol>
+
+        <div class="row">
+
+            <!-- Post Content Column -->
+            <div class="col-lg-8">
+
+                <!-- Preview Image -->
+                <img class="img-fluid rounded d-block mx-auto" src="../images/neural_net.png" alt="A neural network with fully connected layers">
+
+                <hr>
+
+                <!-- Date/Time -->
+                <p>Posted on December 22, 2026</p>
+
+                <hr>
+
+                <!-- Post Content -->
+                <article>
+                    <p class="lead">If I gave an AI lab a hundred times as many brilliant researchers tomorrow, but exactly the same number of GPUs, how much sooner would it train its next model?</p>
+                    <p>That’s the question I keep coming back to when I hear arguments about recursive self-improvement. The basic idea is that once AI can do AI research, it can build a smarter AI, which can build a smarter AI, and so on. Pretty soon, we’re living in a world we barely recognize.</p>
+                    <p>I can see how that might happen. What I’m missing is the argument for why the loop suddenly gets so fast.</p>
+                    <p>For decades, people working on machine learning have been building better tools that help them build better tools. Think about everything that went into making it easy for a researcher to try a new idea on handwritten digits or teach a simulated robot to walk. Each improvement in the research process was available to the people working on the next improvement.</p>
+                    <p>That means we have some history to go on. And I think there are two places where even a much smarter researcher might get stuck.</p>
+                    <h2>How do you know you’re getting smarter?</h2>
+                    <p>Suppose an AI comes up with a new way to train itself. It generates a million math problems, trains on some of them, and gets better at solving the rest.</p>
+                    <p>How much better did it get at doing AI research?</p>
+                    <p>Maybe quite a bit. It might have discovered a better way to break hard problems into manageable pieces. Or it might have gotten very good at the kinds of problems it already knows how to generate. Even a perfect answer checker would leave that question open.</p>
+                    <p>That’s what I mean by a <strong>signal bottleneck</strong>. To improve something, you need a way to tell which changes are worth keeping. The further you want the improvement to generalize, the harder it gets to know whether you’re measuring the right thing.</p>
+                    <p>I’m particularly curious how far an AI could get using feedback it can generate and verify for itself. A better learning algorithm might be discoverable entirely through experiments on a computer. Figuring out why a new manufacturing process keeps ruining silicon wafers might take a few ruined wafers.</p>
+                    <h2>How much better can the software get?</h2>
+                    <p>I started with a thought experiment. What if our algorithms are already 5% as efficient as the best possible way to train a model with a given set of capabilities on today’s GPUs?</p>
+                    <p>That would leave room for a twentyfold improvement. A huge deal, with a ceiling.</p>
+                    <p>My initial intuition came from how much effort we’ve already put into making matrix multiplication run efficiently. There’s a hole in that argument, though. We could be close to the fastest possible way to multiply two matrices and still be doing a thousand times more multiplications than we need.</p>
+                    <p>So I went looking for historical examples. How much of the progress on familiar machine learning problems came from better algorithms, and how much came from running bigger experiments?</p>
+                    <p>I took two studies that estimated the contribution of each factor and averaged their published model comparisons, giving each pair equal weight. I grouped increases in model size, compute and training data under scaling.</p>
+                    <div class="table-responsive">
+                        <table class="table table-sm table-striped">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Historical task</th>
+                                    <th scope="col" class="text-right">Better algorithms</th>
+                                    <th scope="col" class="text-right">Scaling</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row" class="font-weight-normal"><a href="https://arxiv.org/pdf/2212.05153#page=6">ImageNet classification</a></th>
+                                    <td class="text-right">41%</td>
+                                    <td class="text-right">59%</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" class="font-weight-normal"><a href="https://www.proceedings.com/content/079/079017-1856open.pdf#page=7">Next-token prediction</a></th>
+                                    <td class="text-right">20%</td>
+                                    <td class="text-right">80%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>The algorithmic share varied substantially across comparisons, with standard deviations of about 14 percentage points for vision and 11 for language. These are rough summaries of particular model comparisons. Several share the same starting model, and changing the starting point changes the answer.</p>
+                    <p>I wanted a number for robotic control, too. The <a href="https://arxiv.org/abs/2102.04881">study I found</a> measured how many interactions with a simulation it took to learn a task. You can squeeze more learning out of each interaction by spending more compute on it. That leaves the split I care about unresolved.</p>
+                    <p>The language number struck me as surprisingly low. If inventing a new architecture makes it worthwhile to spend a hundred times more on training, how much credit should the architecture get for what happens next?</p>
+                    <p>And there’s another reason to be careful. By 2019, researchers could match AlexNet’s 2012 image classification performance using <a href="https://arxiv.org/abs/2005.04305">44 times less training compute</a>. My hypothetical twentyfold ceiling would already have been wrong if I’d proposed it for that task in 2012.</p>
+                    <p>Algorithms can deliver enormous gains even during a period when scaling accounts for most of the improvement in the best systems.</p>
+                    <h2>What changes when the researcher is software?</h2>
+                    <p>The strongest argument I see for a break with history is that an AI lab could improve the researcher itself and give that improvement to every copy. A discovery that makes an AI better at choosing experiments could make the next discovery cheaper to find.</p>
+                    <p>That brings me back to the lab with a hundred times as many researchers and the same GPUs.</p>
+                    <p>If the researchers mostly produce a longer queue of promising experiments, I’d expect the lab to stay hungry for compute. Eventually, speeding things up could mean building better chips, better lithography machines, and better ways to manufacture the materials those machines use. Those projects run on physical timelines.</p>
+                    <p>If the researchers get good enough to pick the one experiment worth running out of a hundred plausible ideas, the same lab looks very different. And if that experiment makes the next generation even better at picking experiments, now I can see how the pace might change dramatically.</p>
+                    <p>That’s the experiment I’d like to see. Give successive generations of AI researchers the same hardware, the same time budget, and a series of unfamiliar research problems. Charge them for everything, including their own reasoning, the failed runs, and the cost of checking their results. Then see whether their discoveries help the next generation make useful discoveries faster.</p>
+                    <p>We already know that better tools help us build better tools. What I want to know is whether each generation can reliably bring down the cost of finding the next good idea.</p>
+                </article>
+
+                <hr>
+
+            </div>
+
+            <!-- Sidebar Widgets Column -->
+            <div class="col-md-4">
+
+                <!-- Categories Widget -->
+                <div class="card my-4">
+                    <h5 class="card-header">Related Posts</h5>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <ul class="list-unstyled mb-0">
+                                    <li><a href="AI_safety.html">AI Safety</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        <!-- /.row -->
+
+    </div>
+    <!-- /.container -->
+
+    <!-- Footer -->
+    <footer class="py-5 bg-dark">
+        <div class="container">
+            <p class="m-0 text-center text-white">Copyright &copy; Patrick Phillips 2026</p>
+        </div>
+        <!-- /.container -->
+    </footer>
+
+    <!-- Bootstrap core JavaScript -->
+    <script src="../vendor/jquery/jquery.min.js"></script>
+    <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
