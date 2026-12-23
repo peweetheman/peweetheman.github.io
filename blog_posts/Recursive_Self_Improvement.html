@@ -105,19 +105,19 @@
                     <p>That’s the question I keep coming back to when I hear arguments about recursive self-improvement. The basic idea is that once AI can do AI research, it can build a smarter AI, which can build a smarter AI, and so on. Pretty soon, we’re living in a world we barely recognize.</p>
                     <p>I can see how that might happen. What I’m missing is the argument for why the loop suddenly gets so fast.</p>
                     <p>For decades, people working on machine learning have been building better tools that help them build better tools. Think about everything that went into making it easy for a researcher to try a new idea on handwritten digits or teach a simulated robot to walk. Each improvement in the research process was available to the people working on the next improvement.</p>
-                    <p>That means we have some history to go on. And I think there are two places where even a much smarter researcher might get stuck.</p>
-                    <h2>How do you know you’re getting smarter?</h2>
+                    <p>That means we have some history to go on. I’d start with the big three in AI research — data, algorithms, and compute. If AI starts doing more of its own research, which of the three will slow it down first?</p>
+                    <h2>What can the data actually tell you?</h2>
                     <p>Suppose an AI comes up with a new way to train itself. It generates a million math problems, trains on some of them, and gets better at solving the rest.</p>
                     <p>How much better did it get at doing AI research?</p>
                     <p>Maybe quite a bit. It might have discovered a better way to break hard problems into manageable pieces. Or it might have gotten very good at the kinds of problems it already knows how to generate. Even a perfect answer checker would leave that question open.</p>
-                    <p>That’s what I mean by a <strong>signal bottleneck</strong>. To improve something, you need a way to tell which changes are worth keeping. The further you want the improvement to generalize, the harder it gets to know whether you’re measuring the right thing.</p>
+                    <p>That’s what I mean by a <strong>signal bottleneck</strong>. The AI could generate another million examples and still have no idea whether its new training method helped it design a better experiment. That’s the feedback I’d want from the data. The further you want the improvement to generalize, the harder it gets to know whether you’re measuring the right thing.</p>
                     <p>I’m particularly curious how far an AI could get using feedback it can generate and verify for itself. A better learning algorithm might be discoverable entirely through experiments on a computer. Figuring out why a new manufacturing process keeps ruining silicon wafers might take a few ruined wafers.</p>
-                    <h2>How much better can the software get?</h2>
+                    <h2>How much better can the algorithms get?</h2>
                     <p>I started with a thought experiment. What if our algorithms are already 5% as efficient as the best possible way to train a model with a given set of capabilities on today’s GPUs?</p>
                     <p>That would leave room for a twentyfold improvement. A huge deal, with a ceiling.</p>
                     <p>My initial intuition came from how much effort we’ve already put into making matrix multiplication run efficiently. There’s a hole in that argument, though. We could be close to the fastest possible way to multiply two matrices and still be doing a thousand times more multiplications than we need.</p>
                     <p>So I went looking for historical examples. How much of the progress on familiar machine learning problems came from better algorithms, and how much came from running bigger experiments?</p>
-                    <p>I took two studies that estimated the contribution of each factor and averaged their published model comparisons, giving each pair equal weight. I grouped increases in model size, compute and training data under scaling.</p>
+                    <p>I took two studies that estimated the contribution of each factor and averaged their published model comparisons, giving each pair equal weight. I grouped larger models, more compute, and more training examples under scaling. So the table can’t tell us how much of the gain came from more data and how much came from more compute.</p>
                     <div class="table-responsive">
                         <table class="table table-sm table-striped">
                             <thead>
@@ -146,12 +146,13 @@
                     <p>The language number struck me as surprisingly low. If inventing a new architecture makes it worthwhile to spend a hundred times more on training, how much credit should the architecture get for what happens next?</p>
                     <p>And there’s another reason to be careful. By 2019, researchers could match AlexNet’s 2012 image classification performance using <a href="https://arxiv.org/abs/2005.04305">44 times less training compute</a>. My hypothetical twentyfold ceiling would already have been wrong if I’d proposed it for that task in 2012.</p>
                     <p>Algorithms can deliver enormous gains even during a period when scaling accounts for most of the improvement in the best systems.</p>
-                    <h2>What changes when the researcher is software?</h2>
+                    <h2>What can more AI researchers do with the same compute?</h2>
                     <p>The strongest argument I see for a break with history is that an AI lab could improve the researcher itself and give that improvement to every copy. A discovery that makes an AI better at choosing experiments could make the next discovery cheaper to find.</p>
                     <p>That brings me back to the lab with a hundred times as many researchers and the same GPUs.</p>
                     <p>If the researchers mostly produce a longer queue of promising experiments, I’d expect the lab to stay hungry for compute. Eventually, speeding things up could mean building better chips, better lithography machines, and better ways to manufacture the materials those machines use. Those projects run on physical timelines.</p>
                     <p>If the researchers get good enough to pick the one experiment worth running out of a hundred plausible ideas, the same lab looks very different. And if that experiment makes the next generation even better at picking experiments, now I can see how the pace might change dramatically.</p>
                     <p>That’s the experiment I’d like to see. Give successive generations of AI researchers the same hardware, the same time budget, and a series of unfamiliar research problems. Charge them for everything, including their own reasoning, the failed runs, and the cost of checking their results. Then see whether their discoveries help the next generation make useful discoveries faster.</p>
+                    <p>Then I’d run it again, changing one thing at a time. Which would help the lab most — better feedback on its experiments, a better learning rule, or more GPUs?</p>
                     <p>We already know that better tools help us build better tools. What I want to know is whether each generation can reliably bring down the cost of finding the next good idea.</p>
                 </article>
 
